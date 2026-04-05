@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinetic Color Flow Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1 class="title glow-text">Kinetic Color Flow</h1>
+
+        <canvas id="gameCanvas" width="700" height="500"></canvas>
+
+        <div class="ui-panel">
+            <div class="health-display">
+                Health: 
+                <div class="health-bar-container">
+                    <div id="healthBar"></div>
+                </div>
+            </div>
+            <div class="score-item">
+                Score: <span id="scoreDisplay" class="glow-text">0</span>
+            </div>
+            <div class="score-item">
+                High Score: <span id="highScoreDisplay" class="glow-text">0</span>
+            </div>
+        </div>
+
+        <button id="startButton" class="kinetic-button start-button hidden">Start (Space / Tap)</button>
+    </div>
+
+    <!-- Custom Modal for Game Over -->
+    <div id="gameOverModal" class="message-box hidden">
+        <h2 class="modal-title glow-text">ENERGY FIELD COLLAPSED</h2>
+        <p class="final-score">Final Score: <span id="finalScore" class="glow-text">0</span></p>
+        <p class="high-score-text">High Score: <span id="modalHighScore" class="glow-text">0</span></p>
+        <p class="hint-text">Match colors to survive!</p>
+        <button id="modalRestartButton" class="kinetic-button">Restart (Space / Tap)</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
